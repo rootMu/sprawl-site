@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sprawl — Everything that moves</title>
+<meta name="description" content="Wolves, deer, boars, sheep, horses, the square&#x27;s cat and sparrows, and the creatures of the root hollow have all been redrawn by one method, at the same size and in the same style as the people. And the plan for Oakwell&#x27;s secrets is written, with the first half of it built.">
+<meta property="og:title" content="Sprawl — Everything that moves">
+<meta property="og:description" content="Wolves, deer, boars, sheep, horses, the square&#x27;s cat and sparrows, and the creatures of the root hollow have all been redrawn by one method, at the same size and in the same style as the people. And the plan for Oakwell&#x27;s secrets is written, with the first half of it built.">
+<meta property="og:site_name" content="Sprawl">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#141412">
+<link rel="alternate" type="application/rss+xml" title="Sprawl dev blog" href="../blog/feed.xml">
+<link rel="icon" href="../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+<style>.post{max-width:780px;margin:auto}.post h1{font-size:clamp(36px,6vw,64px);line-height:1.1}.post h2{margin-top:36px}.post p{font-size:19px;line-height:1.65}.post figure{margin:24px 0}.post img{width:100%;height:auto;image-rendering:pixelated}.post li{font-size:19px;line-height:1.65;margin:8px 0}</style><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Everything that moves">
+<meta name="twitter:description" content="Wolves, deer, boars, sheep, horses, the square&#x27;s cat and sparrows, and the creatures of the root hollow have all been redrawn by one method, at the same size and in the same style as the people. And the plan for Oakwell&#x27;s secrets is written, with the first half of it built.">
+<meta property="og:image" content="https://rootmu.github.io/sprawl-site/img/blog/docs/pr/creature-overhaul/01-countryside-before-after.png">
+<meta name="twitter:image" content="https://rootmu.github.io/sprawl-site/img/blog/docs/pr/creature-overhaul/01-countryside-before-after.png">
+
+</head>
+<body>
+<nav class="site-nav" aria-label="Site"><div class="in">
+  <a class="mark" href="../index.html">Sprawl<span>.</span></a>
+  <ul><li><a href="../index.html">Home</a></li><li><a href="../oakwell.html">Oakwell</a></li><li><a href="../world/">World</a></li><li><a href="../bestiary.html">Bestiary</a></li><li><a href="../journey.html">Journey</a></li><li><a href="../blog/" aria-current=page>Dev blog</a></li></ul>
+</div></nav>
+<main class="wrap"><article class="post"><p class="eyebrow">11 December 2026</p><h1>Everything that moves</h1>
+<p class="lede">Wolves, deer, boars, sheep, horses, the square&#x27;s cat and sparrows, and the creatures of the root hollow have all been redrawn by one method, at the same size and in the same style as the people. And the plan for Oakwell&#x27;s secrets is written, with the first half of it built.</p>
+<p>Sprawl&#x27;s people have been drawn for a while by the game&#x27;s own figure renderer: a posed body, shaded in the dark, painterly style of the rest of the world. The animals had not caught up. Most of them were small pictures rendered in another tool, drawn with an ink outline the rest of the world does not use, and at about two thirds of the people&#x27;s size. The creatures in the root hollow below the town were flat shapes. Matthew&#x27;s request was simple: everything that moves needs to look a lot better.</p>
+<h2>One renderer for every animal</h2>
+<p>Every animal is now built and drawn the way people are. Each has a skeleton of bones with a body wrapped round it, and its legs are placed where its feet actually go. It is shaded in the same nine tones per colour as the people, with the same violet shade and no ink outline, and drawn at the same scale, so a horse now stands as tall beside you as a horse should.</p>
+<figure><img src="../img/blog/docs/pr/creature-overhaul/01-countryside-before-after.png" alt="The same four places round Oakwell, before on the left and after on the right: the wolves&#x27; den, roe deer by the barley, the boars&#x27; wallow and the rabbit warren. Before, the animals are small and outlined; after, they are full sized and shaded like the traveller." loading="lazy"></figure>
+<p>That covers the wild animals of the countryside: wolves and the pack&#x27;s matriarch, foxes, roe and red deer, boars, rabbits, crows and ravens, adders, giant spiders, and the bones a body leaves behind. It covers the sheep and horses in the pastures, and the cat, rat and sparrows in the square.</p>
+<p>Each way of moving knows how far one stride carries the animal, and the game plays it at exactly the speed the animal is crossing the ground. So feet stay planted instead of sliding.</p>
+<figure><img src="../img/blog/docs/pr/creature-overhaul/03-pastures-after.png" alt="The horse paddock south of Oakwell after the change: sheep behind a dry-stone wall, a chestnut horse under an oak, and the traveller in the field." loading="lazy"></figure>
+<h2>The root hollow</h2>
+<p>The creatures under the town got the same treatment. Rootlings, barkback beetles, spore toads and the rootmother are each built from their own description and drawn as proper figures in the dungeon. The hollow&#x27;s dim light falls on them like everything else down there, but their glowing nodes stay lit.</p>
+<figure><img src="../img/blog/docs/pr/creature-overhaul/05-root-hollow-before-after.png" alt="The root hollow&#x27;s first fight and the remains it leaves, before on the left and after on the right. Before, the creatures are flat yellow shapes; after, they are shaded, many-legged figures, and the remains are a body, not a blob." loading="lazy"></figure>
+<p>The slimes have a small change too: shaded on the same nine tones in the colour of their essence, without an outline.</p>
+<p>Not everything was redrawn. The pedlar&#x27;s pony was already at the people&#x27;s scale. The creatures of the Fernfall Deeps have their own art in progress. People, the Cinder Colossus and the old test scene&#x27;s mythic creatures are unchanged.</p>
+<p>Most of these pictures were taken on a cloud computer drawing in software, not on the machine the game is made on. Some animals, the fox, red deer, adder and spider among them, stood under trees in every view and have only been checked in the tool that draws them. They still need a look in the game, and the full walk-through of the town still needs a run on the Mac.</p>
+<h2>Secrets, planned</h2>
+<p>Matthew has been replaying some old adventure games, and asked for the thing they did best: optional secrets. Things that help but are never needed. Pieces that add up to more health. Hidden places opened by using something you already own, somewhere nobody told you to.</p>
+<p>The plan is written. A secret starts with a tell, a small sign that always means the same thing: a draught, a hollow note underfoot, one thing out of place, an animal that stares, a call at dusk. Then a key, something you already have, used where nobody told you to: a firebolt or a blade on a dead tangle, a pick on a capstone, a rope, or simply waiting for night. Behind it is a gap or a small hidden pocket, and in that, a find.</p>
+<figure><img src="../img/blog/docs/pr/1638-secrets-plan/how-a-secret-works.png" alt="A diagram of the plan, not a game screenshot: a secret&#x27;s five steps, tell, key, gap or pocket, find and count; and the nine secrets planned for Oakwell&#x27;s five districts, from a quick near the well to a knot under the mill bridge." loading="lazy"></figure>
+<p>Two kinds of find matter most. Knots show as studs in your health vial, and four of them fuse into a burl worth five more health for good. Quicks are the small cousins of slimes: a single mote that stirs where one essence stands nearly pure. You win one over, never catch or kill it, and each one you win roosts in the square&#x27;s old oak, which carries one small light for each at dusk.</p>
+<p>Oakwell is meant to hold nine. Nobody places them by hand. A rule reads what the land already has, a choked oak, a stone that does not match its wall, a dry ledge under a bridge, and chooses the spots, so the same rule works on land that has not been made yet.</p>
+<p>That rule is built, along with the record of what each character has noticed, opened and claimed, and it places nine on the land every new game has. Nothing in the game shows a secret yet. The first one you can actually find is next.</p>
+<h2>Also landed</h2>
+<p>The two things in the last pair of posts are now in the game. Oakwell has its lower sun and real shadows, and the town keeps its painted ground between launches, so you are walking much sooner after the first time.</p><p><a href="./">All public posts</a></p></article></main>
+<footer class="site-foot"><div class="in">
+  <span>Sprawl is in development. Built from the game’s own art, data and development notes.</span>
+  <span>Built 11 December 2026</span>
+</div></footer>
+</body>
+</html>

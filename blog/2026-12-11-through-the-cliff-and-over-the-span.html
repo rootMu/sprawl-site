@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sprawl — Through the cliff and over the span</title>
+<meta name="description" content="The way into the Fernfall Deeps is now a cut in the cliff&#x27;s own face, and behind it a cave of dry rock, old bones and a broken plank bridge. Getting there exposed a fault that hid the first room from every new character. It is fixed, and the route through the outer cave has been walked, saved and Continued in every awkward place we could think of.">
+<meta property="og:title" content="Sprawl — Through the cliff and over the span">
+<meta property="og:description" content="The way into the Fernfall Deeps is now a cut in the cliff&#x27;s own face, and behind it a cave of dry rock, old bones and a broken plank bridge. Getting there exposed a fault that hid the first room from every new character. It is fixed, and the route through the outer cave has been walked, saved and Continued in every awkward place we could think of.">
+<meta property="og:site_name" content="Sprawl">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#141412">
+<link rel="alternate" type="application/rss+xml" title="Sprawl dev blog" href="../blog/feed.xml">
+<link rel="icon" href="../assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+<style>.post{max-width:780px;margin:auto}.post h1{font-size:clamp(36px,6vw,64px);line-height:1.1}.post h2{margin-top:36px}.post p{font-size:19px;line-height:1.65}.post figure{margin:24px 0}.post img{width:100%;height:auto;image-rendering:pixelated}.post li{font-size:19px;line-height:1.65;margin:8px 0}</style><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Through the cliff and over the span">
+<meta name="twitter:description" content="The way into the Fernfall Deeps is now a cut in the cliff&#x27;s own face, and behind it a cave of dry rock, old bones and a broken plank bridge. Getting there exposed a fault that hid the first room from every new character. It is fixed, and the route through the outer cave has been walked, saved and Continued in every awkward place we could think of.">
+<meta property="og:image" content="https://rootmu.github.io/sprawl-site/img/blog/docs/pr/1583-cliff-cleft/game-before-after.jpg">
+<meta name="twitter:image" content="https://rootmu.github.io/sprawl-site/img/blog/docs/pr/1583-cliff-cleft/game-before-after.jpg">
+
+</head>
+<body>
+<nav class="site-nav" aria-label="Site"><div class="in">
+  <a class="mark" href="../index.html">Sprawl<span>.</span></a>
+  <ul><li><a href="../index.html">Home</a></li><li><a href="../oakwell.html">Oakwell</a></li><li><a href="../world/">World</a></li><li><a href="../bestiary.html">Bestiary</a></li><li><a href="../journey.html">Journey</a></li><li><a href="../blog/" aria-current=page>Dev blog</a></li></ul>
+</div></nav>
+<main class="wrap"><article class="post"><p class="eyebrow">11 December 2026</p><h1>Through the cliff and over the span</h1>
+<p class="lede">The way into the Fernfall Deeps is now a cut in the cliff&#x27;s own face, and behind it a cave of dry rock, old bones and a broken plank bridge. Getting there exposed a fault that hid the first room from every new character. It is fixed, and the route through the outer cave has been walked, saved and Continued in every awkward place we could think of.</p>
+<p>For the past two weeks most of the work on Sprawl has gone into one short stretch of the game: the walk from Oakwell to the cliff east of town, through the gap in the rock, and across the first cave beyond it. It is the stretch the first playable demo is built around, so it has to hold up when someone plays it without knowing where the seams are.</p>
+<h2>A door in the rock</h2>
+<p>Until the end of November the entrance to the Fernfall Deeps was a crag of rock with a mouth in it, set down on the grass in front of the cliff. It looked like a prop someone had left there. Matthew&#x27;s note on it was short: the entrance is sat in front of the cliff, not built into it, and that needs to change.</p>
+<p>Now the way in is a narrow cut in the cliff face itself, a little taller than a person. It is painted with the ground, so it belongs to the same rock as the rest of the cliff, and the solid part of it is the cut, so you walk right up to the opening and stand in front of it.</p>
+<figure><img src="../img/blog/docs/pr/1583-cliff-cleft/game-before-after.jpg" alt="Two pictures from the running game at the same spot. Before: a mossy block of crag with a doorway stands on the grass in front of the cliff. After: the cliff face runs unbroken and a dark, narrow cut opens in it, with the traveller standing beside it." loading="lazy"></figure>
+<p>Getting there turned up a second problem. The land outside Oakwell&#x27;s walls is laid in thirteen pieces after you arrive, nearest first, and the two pieces that hold this cliff are by far the slowest. A walk stops politely at the edge of land that is not ready yet. Being put down somewhere did not: jumping to the cave mouth could show you half a landscape and half black. Now an unready view is covered in the same frame, with the town&#x27;s name on it, until the land is there. You should never see half land and half nothing. The cliff pieces are still slow, and a traveller who heads straight there can wait some seconds at the edge of the laid land. That is still on the list.</p>
+<h2>The outer cave</h2>
+<p>Behind the cut, the deeps used to open straight into the veil grotto, warm and green and loud with water. Now there is an outer cave first, and it is the opposite of the grotto: dry, cold and dead.</p>
+<figure><img src="../img/blog/docs/pr/1630-deeps-close-off/arrival-before-after.jpg" alt="The arrival point inside the deeps, before and after. Before: moss, leaves and the line about the warm veil grotto. After: bare grey rock and dust in a pool of light, and the new line: a cleft of bare, dry rock, cold air, no sound but your own, and something green far in." loading="lazy"></figure>
+<p>You arrive in a cleft of bare rock. The game says so: cold air, no sound but your own, something green far in. Beyond it is a hall where an old traveller&#x27;s bones lie against the wall, a dead lamp by one hand. Past them, a plank bridge crosses a drop, and its middle planks hang down into the dark.</p>
+<p>There is more than one way over. You can haul the planks up and lash them back with the use key, and the hole closes from both ends. You can leave it half done and come back to it, even after quitting the game. Or you can climb round by a ledge behind and leave the bridge as it is. Walk at the hole and the game tells you all of that in one line.</p>
+<figure><img src="../img/blog/docs/pr/1630-span-route/span-route-1-deck-refused.png" alt="The broken bridge in the game. The traveller stands at its near end, the middle planks hanging into the dark, the bones beyond, and the line: the bridge is broken, its middle planks hang down into the dark; they could be hauled up and lashed back, or there is a ledge behind to climb round by." loading="lazy"></figure>
+<p>Below the bridge is a pit, and in the pit a strangler: a plant at the root of the creepers on the wall. While it lives the creepers writhe and glow, and they can lash you off the wall into the pit. Kill its heart and they shudder and go slack, turning limp and yellow, and then you can climb out by them.</p>
+<figure><img src="../img/blog/docs/pr/1630-deeps-close-off/span-in-game.jpg" alt="Four views of the bridge from the running game: broken, with the bones beyond; a second visit with a third of it mended; mended, with the line the planks hold, the bridge will take your weight; and down in the pit beside the strangler." loading="lazy"></figure>
+<p>Stone can also come down from the roof. When the ground shakes hard under a ledge, from a Cliffback&#x27;s stamp, a charge into the rock or a strong quake, a piece can break loose. A line warns you as the roof cracks, and the stone hurts whoever it lands on. A dodge gets you out from under it; a guard does not. You see the slab on its way down, then a burst of dust and a shake, and broken stone lies where it hit. For now that stone is only dressing on the floor. You do not have to climb over it or go round it.</p>
+<h2>The room that was never shown</h2>
+<p>The worst problem of the fortnight was invisible from the outside. Since the falling-water work merged on 26 November, a brand new character who stepped into the deeps never saw the first room. The game drew it, decided the picture belonged to a different cave, threw it away and drew it again, hundreds of times, behind the smoke at the entrance. Characters with a save were unaffected, which is why the automated checks that run without the game engine never saw it. The nightly checks that run the real game did, and failed.</p>
+<p>The cause was a mix-up between two copies of the same cave made a moment apart. It is fixed, and the fix is guarded. If the game ever throws away a finished picture like that again, it counts as an error and every self-test fails, so it cannot quietly loop again. Each room is now drawn once and kept.</p>
+<h2>Saving in awkward places</h2>
+<p>A demo will be closed in the middle of things, so the plan for it asks that Continue brings back the cave exactly as it was left, wherever that is. Each of these is now checked by saving in one run of the game, closing it, and opening a completely fresh one:</p>
+<ul><li><strong>Halfway across the bridge repair.</strong> The planks you lashed stay lashed.</li><li><strong>Lying in the strangler&#x27;s pit.</strong> You come back in the pit, on the same visit, with the strangler still alive, and can scramble out.</li><li><strong>With stone in the air.</strong> Two slabs were falling when the game saved. Both come back at the same point in their fall, and each lands once. The first run of this check failed. The game had saved correctly, but the check wrote down what it expected a few frames too early. Fixing the check, not the game, was the right answer.</li><li><strong>With a boss down and her brood still alive.</strong> The Motherbloom summons fernstalkers, and Matthew decided they do not die with her. Save with her dead and two of them still on you, and both come back exactly where they were and with the same wounds. Fight them off and her remains can be searched once: two lily saps and four fern fronds.</li><li><strong>On a save from November.</strong> A save made in the deeps by a build from mid-November opens in today&#x27;s game, inside the cave and outside it.</li></ul>
+<p>A related check makes sure Oakwell is the same town in every new game. Four new games, started from different world seeds, each laid out the same eight buildings, the same landmarks and the same three people in the same homes, as the rules for the first county require.</p>
+<h2>What is not right yet</h2>
+<p>Every result above comes from scripted runs: the game driven by real key presses and clicks, with nobody at the keyboard. Many were run on a cloud computer drawing in software, so they prove that things happen, not how quickly. No one has played this stretch by hand yet.</p>
+<ul><li>At play zoom, the Motherbloom&#x27;s body stands upright and hides both you and her brood. That is a readability fault, and it is on the list.</li><li>Continue does not remember your health. You always come back unhurt. Whether it should is Matthew&#x27;s call.</li><li>Nothing in Oakwell yet tells a player the cave is there, or why they would go. That is one of the next pieces of the plan.</li><li>The falling water through the deeps has not had its review in the running game.</li></ul><p><a href="./">All public posts</a></p></article></main>
+<footer class="site-foot"><div class="in">
+  <span>Sprawl is in development. Built from the game’s own art, data and development notes.</span>
+  <span>Built 11 December 2026</span>
+</div></footer>
+</body>
+</html>
